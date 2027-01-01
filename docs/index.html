@@ -61,7 +61,8 @@ const B = N.map((n, i) => key(n, () => set(m ^ 1 << i))), all = key('', () => se
 function key(n, f) { const b = document.createElement('button'), s = document.createElement('span'), e = document.createElement('em'); b.type = 'button'; s.textContent = n; b.append(s, e); b.onclick = f; $('sw').append(b); return b; }
 function paint() { B.forEach((b, i) => { const on = !!(m >> i & 1); b.setAttribute('aria-pressed', on); b.lastChild.textContent = on ? 'On' : 'Off'; }); all.firstChild.textContent = m === 63 ? 'Ruin it again' : 'Just fix it'; all.lastChild.textContent = m === 63 ? 'All off' : 'All on'; }
 async function set(k) { m = k; paint(); $('say').firstChild.textContent = SAY[[...Array(6).keys()].filter(i => m >> i & 1).length]; $('like').textContent = m === 63 ? 'looks' : 'doesn’t look'; const my = ++turn, u = await load(m); if (my === turn) { img.removeAttribute('srcset'); img.src = u; } near(); }
-paint(); const idle = window.requestIdleCallback || (f => setTimeout(f, 600)); addEventListener('load', () => idle(near));
+paint(); const start = +new URLSearchParams(location.search).get('on') & 63; if (start) set(start); // ?on=63 opens with the switches on
+const idle = window.requestIdleCallback || (f => setTimeout(f, 600)); addEventListener('load', () => idle(near));
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()), { threshold: .2 }); document.querySelectorAll('.places video').forEach(v => calm ? v.controls = true : io.observe(v));
 $('copy').onclick = async e => { const b = e.currentTarget; try { await navigator.clipboard.writeText($('cmd').textContent); b.textContent = 'Got it'; } catch { getSelection().selectAllChildren($('cmd')); b.textContent = 'Ctrl+C'; } setTimeout(() => b.textContent = 'Copy', 1800); };
 </script></body></html>
