@@ -5,7 +5,7 @@ A free skill for Claude Code. It renders on your own computer, so there are no A
 
 <p align="center"><a href="https://guhan3132.github.io/scene-forge/"><img src="docs/img/demo.gif" width="880" alt="A courtyard house turning from flat, plastic-looking 3D into a realistic place as six switches are turned on"></a></p>
 
-<h3 align="center"><a href="https://guhan3132.github.io/scene-forge/">▶ Try the live demo</a> &nbsp;·&nbsp; <a href="https://guhan3132.github.io/scene-forge/scene-forge.zip">⬇ Download</a> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="https://x.com/guhanbuilds">Follow on X</a></h3>
+<h3 align="center"><a href="https://guhan3132.github.io/scene-forge/">▶ Try the live demo</a> &nbsp;·&nbsp; <a href="https://github.com/Guhan3132/scene-forge/releases/latest/download/scene-forge.zip">⬇ Download</a> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="https://x.com/guhanbuilds">Follow on X</a></h3>
 
 ## What you say, what you get
 
@@ -27,7 +27,7 @@ Install this skill for me, for all my projects: https://github.com/Guhan3132/sce
 
 **The hands-on way.**
 
-1. [Download the zip](https://guhan3132.github.io/scene-forge/scene-forge.zip).
+1. [Download the zip](https://github.com/Guhan3132/scene-forge/releases/latest/download/scene-forge.zip).
 2. Unzip it into `~/.claude/skills/` (Windows: `C:\Users\<you>\.claude\skills\`). You should end up with `.claude/skills/scene-forge/SKILL.md`.
 3. Start a new Claude Code session.
 
@@ -70,6 +70,11 @@ Flat, toy-like 3D is usually missing these six things. They are all on by defaul
 | `examples/` | the workshop and the tea stall |
 | `engine/`, `scripts/` | the renderer and its command-line tool |
 | `docs/` | the demo page |
+| `tools/` | packs the download |
+
+## Like it?
+
+If it made you something good, give it a ⭐ at the top of this page. Stars are how other people find it.
 
 ## Who made this
 
