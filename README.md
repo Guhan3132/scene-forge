@@ -5,7 +5,7 @@ A free skill for Claude Code. It renders on your own computer, so there are no A
 
 <p align="center"><a href="https://guhan3132.github.io/scene-forge/"><img src="docs/img/demo.gif" width="880" alt="A courtyard house turning from flat, plastic-looking 3D into a realistic place as six switches are turned on"></a></p>
 
-<h3 align="center"><a href="https://guhan3132.github.io/scene-forge/">▶ Try the live demo</a> &nbsp;·&nbsp; <a href="https://guhan3132.github.io/scene-forge/scene-forge.zip">⬇ Download</a> &nbsp;·&nbsp; <a href="#install">Install</a></h3>
+<h3 align="center"><a href="https://guhan3132.github.io/scene-forge/">▶ Try the live demo</a> &nbsp;·&nbsp; <a href="https://guhan3132.github.io/scene-forge/scene-forge.zip">⬇ Download</a> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="https://x.com/guhanbuilds">Follow on X</a></h3>
 
 ## What you say, what you get
 
@@ -70,6 +70,10 @@ Flat, toy-like 3D is usually missing these six things. They are all on by defaul
 | `examples/` | the workshop and the tea stall |
 | `engine/`, `scripts/` | the renderer and its command-line tool |
 | `docs/` | the demo page |
+
+## Who made this
+
+Guhan. I make more of these: follow [@guhanbuilds on X](https://x.com/guhanbuilds) for the next one.
 
 ## Licence
 

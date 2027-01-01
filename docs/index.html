@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Scene Forge: describe a place, get a 3D video</title>
 <meta name="description" content="A free Claude skill. Describe a place and Claude builds it in 3D, films it and gives you a video, rendered on your own computer.">
-<meta property="og:title" content="Scene Forge: describe a place, get a 3D video"><meta property="og:description" content="Your 3D looks like plastic. Flip six switches and watch it stop."><meta property="og:image" content="https://guhan3132.github.io/scene-forge/img/card.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Scene Forge: describe a place, get a 3D video"><meta property="og:description" content="Your 3D looks like plastic. Flip six switches and watch it stop."><meta property="og:image" content="https://guhan3132.github.io/scene-forge/img/card.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:creator" content="@guhanbuilds">
 <link rel="preload" href="fonts/plex.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" as="image" href="demo/0.webp" imagesrcset="demo/s/0.webp 960w, demo/0.webp 1920w" imagesizes="100vw" fetchpriority="high">
 <style>
 @font-face{font-family:Plex;font-weight:100 700;font-display:swap;src:url(fonts/plex.woff2) format("woff2")}
@@ -48,11 +48,11 @@ figcaption{position:absolute;left:0;bottom:0;max-width:88%;background:var(--red)
 <section class="get" id="install"><h2>Go on, install it.</h2><div><h3>The lazy way</h3><p>Paste this into Claude Code. Let it do the work. Nosy? <a href="https://github.com/Guhan3132/scene-forge">Read the code on GitHub</a>.</p><div class="cmd"><code id="cmd">Install this skill for me, for all my projects: https://<wbr>github.com/<wbr>Guhan3132/<wbr>scene-forge</code><button class="btn" id="copy">Copy</button></div></div>
 <div><h3>The hands-on way</h3><ol><li><a href="scene-forge.zip" download>Download the zip</a>.</li><li>Unzip it into <code>~/.claude/skills/</code> or, on Windows, <code>C:\Users\you\.claude\skills\</code></li><li>Start a new Claude Code session and describe a place.</li></ol><p style="margin-top:16px">You need <a href="https://nodejs.org">Node.js</a> 18 or newer. Claude fetches anything else that’s missing.</p></div></section>
 <section class="bad"><h2>What it’s bad at.</h2><dl><dt>Faces</dt><dd>People and animals come out wrong. Ask for the room they just left.</dd><dt>Old laptops</dt><dd>Without a graphics card, a short draft can take 20 minutes or more. Go make tea.</dd><dt>Mac and Linux</dt><dd>Should work. Nobody has tried. Be first, then tell me on GitHub.</dd></dl></section>
-<section class="next" id="next" hidden><div><h2>I make more of these.</h2><p>The download is yours either way. Follow me if you want the next one.</p></div><a class="btn" data-x hidden>Follow on X</a></section>
+<section class="next" id="next" hidden><div><h2>I make more of these.</h2><p>The download is yours either way. Follow <b>@guhanbuilds</b> if you want the next one.</p></div><a class="btn" data-x hidden>Follow on X</a></section>
 </main>
 <footer>MIT licence. <a href="https://github.com/Guhan3132/scene-forge">Source on GitHub</a>. Music in the video: Sascha Ende, <a href="https://ende.app">ende.app</a> (CC BY 4.0).</footer>
 <script>
-const X_HANDLE = ''; // your X name without the @. Empty = no follow buttons
+const X_HANDLE = 'guhanbuilds'; // your X name without the @. Empty = no follow buttons
 const $ = i => document.getElementById(i); if (X_HANDLE) { $('next').hidden = false; document.querySelectorAll('[data-x]').forEach(a => { a.href = 'https://x.com/intent/follow?screen_name=' + X_HANDLE; a.target = '_blank'; a.rel = 'noopener'; a.hidden = false; }); } else document.querySelector('footer').className = 'solo';
 const N = ['Rounded edges', 'Real materials', 'Imperfections', 'Bounced light', 'Light in the air', 'Camera lens'], SAY = ['Ugh. Plastic.', 'Still plastic.', 'Getting warmer.', 'Oh. Hello.', 'Wait, what?', 'Okay, stop.', 'Yes, it’s code.'];
 const img = document.querySelector('#pic img'), small = matchMedia('(max-width:900px)').matches && devicePixelRatio < 2.6 || navigator.connection?.saveData, url = k => 'demo/' + (small ? 's/' : '') + k + '.webp', keep = {}; let m = 0, turn = 0;
