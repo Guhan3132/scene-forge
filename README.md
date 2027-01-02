@@ -84,4 +84,4 @@ Guhan. I make more of these: follow [@guhanbuilds on X](https://x.com/guhanbuild
 
 ## Licence
 
-[MIT](LICENSE). Use it, change it, share it. Music in the intro video: Sascha Ende, [ende.app](https://ende.app) (CC BY 4.0).
+[MIT](LICENSE). Use it, change it, share it.
