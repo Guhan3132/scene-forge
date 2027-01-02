@@ -11,7 +11,7 @@ A free skill for Claude Code. It renders on your own computer, so there are no A
 
 > Make a 10 second vertical video of an old village library on a rainy morning.
 
-That sentence made the library below. The other two come with the skill as examples.
+That sentence made the library below. I improved the rain on the window afterwards. The other two come with the skill as examples.
 
 | Village library | Watchmaker's workshop | Tea stall at night |
 |:---:|:---:|:---:|
@@ -22,8 +22,10 @@ That sentence made the library below. The other two come with the skill as examp
 **The lazy way.** Paste this into Claude Code:
 
 ```
-Install this skill for me, for all my projects: https://github.com/Guhan3132/scene-forge
+Install this Claude Code skill for me, for all my projects. Download and unzip it: https://github.com/Guhan3132/scene-forge/releases/latest/download/scene-forge.zip
 ```
+
+Then start a new Claude Code session. For one project only, say "for this project only" instead.
 
 **The hands-on way.**
 
@@ -67,7 +69,7 @@ Flat, toy-like 3D is usually missing these six things. They are all on by defaul
 |---|---|
 | `SKILL.md` | the instructions Claude follows |
 | `references/` | how to build a scene, and how to judge the picture |
-| `examples/` | the workshop and the tea stall |
+| `examples/` | the workshop (`watchmaker`) and the tea stall (`rain-tea-stall`) |
 | `engine/`, `scripts/` | the renderer and its command-line tool |
 | `docs/` | the demo page |
 | `tools/` | packs the download |

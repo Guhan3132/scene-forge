@@ -30,9 +30,9 @@ Flat, toy-like 3D is almost always missing these six things. All are on by defau
 
 **3. Design before coding.** Write down for yourself: a floor plan in metres, where the sun enters, one hero object, three depths (something near, the subject, something behind), and 15 or more small objects that tell who uses this place. Real places are full. An empty room looks fake whatever the lighting.
 
-**4. Write `PROJECT/scene.js` and `PROJECT/camera.js`.** Start from nothing, or copy the workshop with `FORGE new PROJECT` if the request is close to it. Read [references/scene-api.md](references/scene-api.md) first. Read the closer example before you start: [watchmaker](examples/watchmaker/scene.js) for an interior by day, [rain-tea-stall](examples/rain-tea-stall/scene.js) for outdoors at night.
+**4. Write `PROJECT/scene.js` and `PROJECT/camera.js`.** Start from nothing, or copy the workshop (`examples/watchmaker`) with `FORGE new PROJECT` if the request is close to it. Read [references/scene-api.md](references/scene-api.md) first. Read the closer example before you start: [watchmaker](examples/watchmaker/scene.js) for an interior by day, [rain-tea-stall](examples/rain-tea-stall/scene.js) for outdoors at night.
 
-**5. Look, then fix.** `FORGE stills PROJECT --t <start,middle,end> --spp 16`, then open every picture and look at it. Work through [references/look-checklist.md](references/look-checklist.md). Expect two to four rounds. Do not show the user a first attempt with visible faults.
+**5. Look, then fix.** `FORGE stills PROJECT --t <start,middle,end> --spp 16`, then open every picture and look at it. Add `--scale .5` for faster half-size pictures while you are still changing the layout. Work through [references/look-checklist.md](references/look-checklist.md). Expect two to four rounds. Do not show the user a first attempt with visible faults.
 
 **6. Show the user** the best still and ask whether to change anything before the long render. Skip this if they said to go straight through.
 
